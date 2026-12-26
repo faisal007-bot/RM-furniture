@@ -10,6 +10,8 @@ html,
 body {
   overflow-x: clip;
   scroll-behavior: smooth;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
 }
 
 :root {
@@ -447,7 +449,7 @@ body {
   color: #ffffff;
   white-space: nowrap;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-  transition: transform 0.s ease-in-out;
+  transition: transform 0.5s ease-in-out;
   border-radius: 30px;
   font-weight: 600;
   font-size: 1.2rem;
