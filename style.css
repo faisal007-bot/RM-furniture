@@ -88,7 +88,7 @@ body {
   border-radius: 30px;
   text-decoration: none;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-  transition: transform 0.3s ease-in-out;
+  transition: transform 0.5s ease-in-out;
 }
 
 /* Hero */
@@ -146,7 +146,7 @@ body {
   border-radius: 30px;
   text-decoration: none;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease-in-out;
+  transition: transform 0.5s ease-in-out;
   display: inline-block;
 }
 
@@ -278,111 +278,6 @@ body {
   margin-bottom: 0.5rem;
 }
 
-/* Product Sections */
-.sofa-sets {
-  scroll-margin-top: 5rem;
-  margin-top: 0.4rem;
-  padding: clamp(1rem, 1.5vw, 2.5rem);
-  box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.5);
-  background: linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0.6),
-    rgba(218, 182, 182, 0.856)
-  );
-}
-
-.sofa-sets h3 {
-  text-align: center;
-  font-size: clamp(1.25rem, 2.3vw, 2rem);
-  text-transform: uppercase;
-  text-shadow: 7px 8px 5px rgba(0, 0, 0, 0.3);
-  background: linear-gradient(
-    to right,
-    rgba(0, 0, 0, 0.6),
-    rgba(218, 182, 182, 0.856)
-  );
-  color: rgba(0, 0, 0, 0.6);
-  border-radius: 30px;
-  width: min(50%, 36rem);
-  min-width: 240px;
-  margin-inline: auto;
-  transition: transform 0.5s ease;
-}
-
-.sofa-flex {
-  margin-top: 1rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  gap: 1.5rem;
-}
-
-.sofa-card {
-  display: flex;
-  flex-direction: column;
-  flex: 1 1 240px;
-  max-width: 340px;
-  transition: transform 0.5s ease;
-  padding: 0 1rem;
-}
-
-.sofa-card img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 4;
-  object-fit: cover;
-  box-shadow: 5px 5px 4px 7px rgba(0, 0, 0, 0.2);
-  border: 10px solid rgba(184, 172, 172, 0.5);
-  border-radius: 10px;
-  align-self: center;
-  display: block;
-}
-
-.sofa-card h4 {
-  padding-top: 0.7rem;
-  margin: 1rem 0;
-  text-align: center;
-  font-weight: 600;
-  letter-spacing: -0.015rem;
-  word-spacing: 0.1rem;
-  text-transform: capitalize;
-}
-
-.sofa-card p {
-  text-align: left;
-  width: 100%;
-  max-width: 38ch;
-  font-size: 0.92rem;
-  font-weight: 400;
-  line-height: 1.55;
-  color: #2f2624;
-  margin-bottom: 1rem;
-}
-
-.sofa-card a {
-  margin-top: auto;
-  text-decoration: none;
-  display: inline-flex;
-  background: linear-gradient(
-    to bottom,
-    var(--tertiary-color),
-    var(--secondary-color)
-  );
-  align-self: center;
-  color: #ffffff;
-  white-space: nowrap;
-  font-weight: 600;
-  font-size: 1.2rem;
-  text-align: center;
-  padding: 0.6em 1.25em;
-  border-radius: 30px;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-  transition: transform 0.3s ease-in-out;
-  margin-bottom: 1rem;
-}
-
 /* Custom CTA */
 .custom-section {
   margin-top: 0.5rem;
@@ -432,7 +327,7 @@ body {
   padding: 0.6em 1.25em;
   border-radius: 30px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-  transition: transform 0.3s ease-in-out;
+  transition: transform 0.5s ease-in-out;
 }
 
 /* Gallery */
@@ -552,7 +447,7 @@ body {
   color: #ffffff;
   white-space: nowrap;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-  transition: transform 0.3s ease-in-out;
+  transition: transform 0.s ease-in-out;
   border-radius: 30px;
   font-weight: 600;
   font-size: 1.2rem;
@@ -680,7 +575,6 @@ body {
 
   .beautiful-button:hover,
   .hero-link:hover,
-  .sofa-card a:hover,
   .custom-section a:hover,
   .contact-links a:hover,
   .contact-details > a:hover {
@@ -702,15 +596,6 @@ body {
     cursor: pointer;
   }
 
-  .sofa-sets h3:hover {
-    transform: scaleX(1.2);
-    cursor: default;
-  }
-
-  .sofa-card:hover {
-    transform: translateX(1.2rem) scale(1.05);
-  }
-
   .gallery-grid article img:hover {
     transform: scale(1.1) rotate(5deg);
   }
@@ -722,7 +607,6 @@ body {
 
 /* Responsive Breakpoints */
 @media (max-width: 900px) {
-  .sofa-sets,
   .gallery,
   .contact {
     scroll-margin-top: 8rem;
@@ -740,15 +624,9 @@ body {
     gap: 0.5rem 0.9rem;
   }
 
-  .sofa-sets h3,
   .gallery-group h3 {
     width: 100%;
     min-width: 0;
-  }
-
-  .sofa-card {
-    max-width: 100%;
-    padding: 0 0.25rem;
   }
 
   .hero-actions {
